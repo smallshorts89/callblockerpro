@@ -12,7 +12,7 @@
                 
   Incoming call information
   When a call arrives, the app reads the caller's phone number to decide whether to allow or block it. This happens entirely on
-   your device and is never transmitted anywhere.                                                                              
+  your device and is never transmitted anywhere.                                                                              
                                                                                                                                
   Contacts                                                                                                                     
   If you enable "Allow all contacts" (on by default), the app checks your phone's contact book on each incoming call to decide
